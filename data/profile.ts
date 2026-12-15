@@ -60,6 +60,21 @@ export const projects: Project[] = [
     repo: "https://github.com/David277353/Sales-Forecasting-Inventory-Planning",
   },
   {
+    title: "Resilience Rewired: Financial Resilience Engine",
+    period: "Nov 2026",
+    role: "Sheridan Datathon 2026 (Tangerine track) · my own build; team of 3",
+    question:
+      "How long could a bank customer last if their income dropped tomorrow, and what should they do about it?",
+    tools: ["Python", "pandas", "SciPy", "Streamlit", "Altair", "Hypothesis testing"],
+    results: [
+      "Found that pre-loan minimum balance separates defaults from repaid loans (AUC 0.83 in-sample, 682 loans)",
+      "Showed 26.2% of 4,500 accounts already overspend monthly; 35% would run out of savings within 6 months of a job loss",
+      "Verified the engine with 9 tests, including an independent reference implementation built from the raw files",
+    ],
+    image: undefined, // TODO: copy docs/screenshots/01_know_the_customer.png from the repo to public/images/resilience.png, then set "/images/resilience.png"
+    repo: "https://github.com/David277353/financial-resilience-engine",
+  },
+  {
     title: "E-Commerce Data Analytics",
     period: "Jan–Feb 2026",
     role: "Solo",
@@ -104,14 +119,6 @@ export const projects: Project[] = [
       "Wrote a 1-page insight memo with 5 recommendations for program leads",
     ],
   },
-  {
-    title: "Olist E-commerce Analytics Warehouse",
-    role: "Solo",
-    question: "Modelling a real Brazilian marketplace dataset into analytics-ready marts.",
-    tools: ["PostgreSQL", "dbt", "Power BI"],
-    results: ["Staging → intermediate → marts layers in progress"],
-    inProgress: true,
-  },
 ];
 
 export const experience = [
@@ -129,6 +136,6 @@ export const experience = [
 export const skills = {
   "Querying & data": ["SQL", "BigQuery", "PostgreSQL", "Python (pandas)"],
   "BI & reporting": ["Power BI", "DAX", "Excel", "Tableau (basic)"],
-  "Modelling": ["Star schema", "SCD Type 2", "Medallion architecture", "dbt (learning)"],
+  "Modelling": ["Star schema", "SCD Type 2", "Medallion architecture"],
   "ML": ["LightGBM", "SHAP", "Time-series validation"],
 };
